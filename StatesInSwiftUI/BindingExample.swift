@@ -25,10 +25,10 @@ struct BindingExample: View {
                     RectangleView(color: color3)
                 }
                 
-                ColorPicker("Left Rectangle", selection: $color1)
-                ColorPicker("Center rectangle", selection: $color2)
-                ColorPicker("Right rectangle", selection: $color3)
-            }
+                CustomColorPickerView(selectedColor: $color1  , text: "Left Rectangle")
+                CustomColorPickerView(selectedColor: $color2  , text: "Center Rectangle")
+                CustomColorPickerView(selectedColor: $color3  , text: "Right Rectangle")
+          }
             
             
         }

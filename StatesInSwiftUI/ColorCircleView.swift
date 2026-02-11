@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ColorCircleView: View {
-    let collor: Color
+    let color: Color
     let isSelected: Bool
     
     let selectedDim = 30.0
@@ -20,10 +20,15 @@ struct ColorCircleView: View {
     
     var body: some View {
         Circle()
-            .fill()
+            .fill(color)
+            .frame(width: dim, height: dim)
     }
 }
 
 #Preview {
-    ColorCircleView(collor: .blue, isSelected: true)
+    VStack {
+        ColorCircleView(color: .blue, isSelected: true)
+        ColorCircleView(color: .red, isSelected: false)
+
+    }
 }
